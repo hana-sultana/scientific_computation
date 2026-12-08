@@ -1,4 +1,4 @@
-#include "../infect.hpp"
+#include "infect.hpp"
 
 #include <algorithm>
 #include <cstddef>
