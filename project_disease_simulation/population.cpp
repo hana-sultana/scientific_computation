@@ -13,6 +13,14 @@ public:
     int vaccinated = 0;
 };
 
+
+
+
+
+
+
+
+
 class Population {
 public:
     Population(int side)
@@ -32,6 +40,21 @@ public:
         }
         return true;
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     bool random_vaccination(int count, std::default_random_engine& generator) {
         std::vector<int> positions = pick_susceptible_positions(count, generator);
