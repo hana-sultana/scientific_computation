@@ -15,7 +15,15 @@ target_link_libraries(population PRIVATE infect)
 
 enable_testing()
 add_test(NAME interaction_checks COMMAND interaction)
-add_test(NAME population_checks COMMAND population)
+add_test(
+    NAME population_checks
+    COMMAND bash -c [=[printf '%s\n' 50 | "$1"]=] population-test "$<TARGET_FILE:population>"
+)
 
 add_executable(contain ../contain.cpp)
 add_test(NAME contain_checks COMMAND contain)
+
+option(BUILD_BONUS "Build the bonus exercises with OpenMP and Eigen" OFF)
+if(BUILD_BONUS)
+    add_subdirectory(bonus)
+endif()
