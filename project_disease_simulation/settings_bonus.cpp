@@ -1,8 +1,9 @@
 #include <iostream>
 
 class Disease {
+
 public:
-    int& duration() {
+    int& duration() { 
         return illness_days_;
     }
 
