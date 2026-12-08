@@ -8,6 +8,7 @@
 
 #include <omp.h>
 
+
 void update_one_at_a_time(std::vector<Person>& population, int) {
     for (Person& person : population) {
         person.one_more_day();
